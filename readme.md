@@ -7,3 +7,6 @@ Comandos:
 - git status
 - git add
 - git comit
+- git clone
+- git push
+- git pull
